@@ -7,7 +7,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,45:111827,100:06B6D4&text=ANUBHAB%20DAS&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Cybersecurity%20%7C%20Full-Stack%20Engineering%20%7C%20Applied%20AI&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Anubhab Das — cybersecurity, full-stack engineering and applied AI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+security-aware+digital+experiences;Turning+ideas+into+useful+full-stack+products;Exploring+AI+systems+and+privacy-preserving+tech;Researching+security%2C+TinyML+%26+edge+computing" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+security-aware+digital+experiences;Turning+ideas+into+useful+full-stack+products;Exploring+AI+systems+and+privacy-preserving+tech;Exploring+multi-agent+AI+systems+and+security" alt="Animated introduction" />
 
 </div>
 
@@ -15,16 +15,39 @@
 
 ## `WhoamI`
 
-Hey! I'm **Anubhab Das** — a Cyber Security undergraduate at **Guru Nanak Institute of Technology (GNIT), Kolkata**, graduating in 2028. I like working where **web engineering, security, and applied AI**, understanding a problem, building the system, testing the edges, and polishing the experience.
+Hey! I'm **Anubhab Das** — a Cyber Security undergraduate at **Guru Nanak Institute of Technology (GNIT), Kolkata**, graduating in 2028. I enjoy the overlap between **web engineering, security, and applied AI** — from understanding a problem to building a system, testing its edges, and polishing the experience.
 
 - 🛡️ **Security:** web application security, phishing detection, email-threat analysis, and secure-by-design development.
 - 🧩 **Engineering:** full-stack applications, REST APIs, streaming interfaces, integrations, CI, and deployment.
 - 🤖 **Applied AI:** multi-agent workflows, ML-assisted threat analysis, and practical LLM integrations.
-- 🔬 **Research:** blockchain security, IoT, post-quantum cryptography, TinyML, federated learning, and edge systems.
-- 🌱 **Community:** Web Development Associate at GDG On Campus GNIIT; Class Representative at GNIT.
+- 🔬 **Research:** cybersecurity and artificial intelligence (AI), with an interest in building reliable and secure systems.
+- 🌱 **Community:** Web Development Associate at GDG On Campus GNIT; Class Representative at GNIT.
 - 🤝 **Open to:** thoughtful open-source collaboration, research, internships, and projects in security, full-stack development, or applied AI.
 
 > **My approach:** build things that are useful, make their limitations clear, and keep improving them.
+
+## `ASSEMBLY`
+
+<div align="center">
+
+<a href="https://github.com/anubhab7105/Assembly">
+  <img width="100%" src="./assets/assembly/assembly-hero.jpg" alt="Assembly — an experimental multi-agent AI workspace" />
+</a>
+
+**An experimental multi-agent AI workspace for independent solving, structured disagreement, and synthesis.**
+
+`PLAN` → `SOLVE INDEPENDENTLY` → `COMPARE & CHALLENGE` → `SYNTHESIZE`
+
+<a href="https://github.com/anubhab7105/Assembly"><img src="https://img.shields.io/badge/EXPLORE-Assembly-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Explore Assembly on GitHub"/></a>
+<a href="https://assembly-ai.hashnode.dev/assembly-an-experimental-multi-agent-ai-workspace-for-independent-solving-structured-disagreement-and-synthesis"><img src="https://img.shields.io/badge/READ-Engineering%20Overview-0D1117?style=for-the-badge&logo=hashnode&logoColor=2962FF" alt="Read the Assembly engineering overview"/></a>
+
+</div>
+
+Assembly coordinates a temporary team of AI agents that work independently, examine disagreements, and produce a synthesized answer with sources and uncertainty notes where available. The supported investigation workspace runs locally, with users configuring their own model-provider keys.
+
+**Stack:** Next.js · React · TypeScript · FastAPI · Python
+
+<sub>Assembly is an experimental research project, not a guarantee of correctness. Important claims should always be independently verified.</sub>
 
 ## `TOOLBOX`
 
@@ -43,7 +66,7 @@ Hey! I'm **Anubhab Das** — a Cyber Security undergraduate at **Guru Nanak Inst
 
 **Security & engineering practice:** OWASP Top 10 awareness · input validation · XSS/SQLi/CSRF mitigation · SSRF safeguards · JWT/bcrypt · rate limiting · security headers · pytest · Vitest · Playwright · GitHub Actions · dependency auditing.
 
-**AI & research interests:** scikit-learn · URL feature engineering · NLP · LLM API integration (Groq, OpenAI, Gemini) · multi-agent orchestration · blockchain/IoT security · TinyML · federated learning · privacy-aware edge systems.
+**AI & research interests:** multi-agent AI systems · LLM orchestration · applied machine learning · model evaluation · secure AI systems.
 
 ## `ACTIVITY`
 
